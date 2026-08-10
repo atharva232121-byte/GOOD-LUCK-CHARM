@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forgive Me?</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            /* Beautiful floral background image from Unsplash */
+            background: url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=1200&auto=format&fit=crop') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Glassmorphism container for a modern look */
+        .card {
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(8px);
+            border-radius: 24px;
+            padding: 30px;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+
+        .media-box {
+            width: 100%;
+            max-height: 280px;
+            border-radius: 16px;
+            overflow: hidden;
+            margin: 20px 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .media-box video, .media-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .song-line {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #4a4a4a;
+            margin-top: 25px;
+            padding: 12px;
+            background: rgba(255, 240, 245, 0.9);
+            border-radius: 12px;
+            border: 1px dashed #ffb6c1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- Section 1: Question -->
+        <h1>Are you still angry with me ma'am? 🥺</h1>
+
+        <!-- Video Player (Replace video.mp4 with your video link or local file) -->
+        <div class="media-box">
+            <video autoplay loop muted playsinline>
+                <source src="video.mp4" type="video/mp4">
+                <!-- Fallback cute GIF if video isn't provided -->
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3Z2ZnR0bGFmZHJmZGR5MXIwb2kyNzFtdnd3OHJmMWtwOTFwbWV2YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L9543L40I4J4Y/giphy.gif" alt="Sad cute reaction">
+            </video>
+        </div>
+
+        <!-- Final Song Line -->
+        <div class="song-line">
+            "tuhi meri soniye ni good luck charm" ✨❤️
+        </div>
+    </div>
+
+</body>
+</html>
